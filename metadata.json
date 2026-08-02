@@ -1,0 +1,8 @@
+{
+  "name": "Practice with Common Expressions",
+  "description": "Interactive English listening comprehension app focusing on common idioms, phrasal verbs, and everyday fixed expressions, complete with dual-voice speech synthesis, interactive practice & test modes, complete audio scripts, and detailed bilingual explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
